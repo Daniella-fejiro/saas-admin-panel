@@ -1,0 +1,299 @@
+body{
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.loginpage{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(255, 251, 251);
+    padding: 2rem;
+}
+.loginpage form{
+    display: flex;
+    width: 30%;
+    flex-direction: column;
+    gap: 1rem;
+    border: 2px solid red;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgb(160, 158, 158);
+}
+.loginpage label{
+    display: flex;
+    gap: .5rem;
+    flex-direction: column;
+}
+.loginpage form input{
+    border: 1px solid red;
+    font-weight: bold;
+    padding: 8px;
+    font-size: .8rem;
+    border-radius: 8px;
+    background-color: #fdfcfc;
+    margin: 0;
+}
+.loginpage form input:focus{
+    border: 1px solid red;
+}
+.loginpage h2{
+    font-size: 2.5rem;
+    color: red;
+}
+.loginpage button{
+    background-color: red;
+    border: none;
+    padding: .6rem 0;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s ease;
+}
+.loginpage button:hover{
+    transform: scale(1.02);
+    background-color: rgb(206, 0, 0);
+}
+.loginpage form select{
+    padding: .4rem;
+    border: 1px solid red;
+    border-radius: 8px;
+}
+
+
+
+
+
+.sidebar{
+    display: flex;
+    position: sticky;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    width: 10rem;
+    background: #111827;
+    padding: 20px;
+    height: 100vh;
+    gap: 1.2rem;
+    transition: .3s ease;
+}
+
+.sidebar.closed{
+    display: none;
+}
+.sidebar .nav-item{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 95%;
+    padding: 12px;
+    border: none;
+    font-size: 1.3rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background: #111827;
+    color: whitesmoke;
+    text-decoration: none;
+}
+.sidebar .nav-item:hover{
+    background: #1f2937;
+}
+.sidebar .nav-item.active{
+    background: #2563eb;
+}
+.sidebar .icon{
+    font-size: 20px;
+}
+
+
+
+
+.mainlayout{
+    display: flex;
+    min-height: 100vh;
+}
+.mainlayout .content{
+    background-color: rgb(179, 180, 202);
+    height: 100%;
+    color: rgb(3, 3, 61);
+    width: 100%;
+    overflow-y: auto;
+}
+.secondcol{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    overflow-x: hidden;
+    align-items: start;
+}
+.secondcol.full {
+    margin-left: 0;
+}
+.top{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.topbar{
+    height: 60px;
+    width: 100%;
+    background: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    padding: 0 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+@media(max-width:768px){
+    .sidebar{
+        height: 100vh;   
+        transform: none;      
+        width: 10rem;
+        overflow: hidden;
+    }
+    .sidebar .nav-item{
+        font-size: 1rem;
+    
+    }
+    .sidebar .icon{
+        font-size: 15px;
+    }
+    .sidebar.closed{
+        transform: translateX(-100%);
+        padding: 0;
+        overflow: hidden;
+    }
+    .topbar h3{
+        font-size: .9rem;
+        text-align: center;
+        padding-right: 1rem;
+    }
+    .mainlayout .content{
+        overflow-y: scroll;
+    }
+    
+}
+
+.projects{
+    padding: 20px;
+}
+.projects .header{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+.projects .createformbtn{
+    background: #2563eb;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+.formbtns{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.createformbtn:hover{
+    background: #1e40af;
+}
+.projects form{
+    background: whitesmoke;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.projects form input, .projects form select, .projects form textarea{
+    padding: 10px;
+    border: 1px solid #054719;
+    border-radius: 6px;
+}
+.projects form button{
+    background-color: #16a34a;
+    color: white;
+    padding: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.projects form button:hover{
+    background: #15803d;
+}
+.projects h2{
+    text-align: center;
+    font-size: 2rem;
+    color: rgb(1, 1, 44);
+}
+.projects form textarea{
+    height: 5rem;
+}
+.projectsbox{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.project-card{
+    background: whitesmoke;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    width: 250px;
+}
+.projbtn{
+    border: none;
+    font-size: .8rem;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 6px;
+    margin-right: 10px;
+    color: white;
+}
+.delbtn{
+    background-color: #f71616;
+}
+.editbtn{
+    background-color: #ffbb00;
+}
+
+
+.modaloverlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.modal{
+    background: whitesmoke;
+    padding: 25px;
+    border-radius: 10px;
+    width: 50%;
+    height: fit-content;
+}
+.modal h3{
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin: 0;
+}
